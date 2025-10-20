@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 520" role="img" aria-label="Recherche de fuites - imagerie technique">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="grid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.25)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.05)"/>
+    </linearGradient>
+    <radialGradient id="pulse" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="520" fill="url(#bg)"/>
+  <!-- grid -->
+  <g stroke="rgba(255,255,255,0.15)" stroke-width="1">
+    <!-- vertical lines -->
+    <g>
+      <line x1="0" y1="80" x2="1400" y2="80"/><line x1="0" y1="140" x2="1400" y2="140"/>
+      <line x1="0" y1="200" x2="1400" y2="200"/><line x1="0" y1="260" x2="1400" y2="260"/>
+      <line x1="0" y1="320" x2="1400" y2="320"/><line x1="0" y1="380" x2="1400" y2="380"/>
+      <line x1="0" y1="440" x2="1400" y2="440"/>
+    </g>
+    <g>
+      <line x1="120" y1="0" x2="120" y2="520"/><line x1="240" y1="0" x2="240" y2="520"/>
+      <line x1="360" y1="0" x2="360" y2="520"/><line x1="480" y1="0" x2="480" y2="520"/>
+      <line x1="600" y1="0" x2="600" y2="520"/><line x1="720" y1="0" x2="720" y2="520"/>
+      <line x1="840" y1="0" x2="840" y2="520"/><line x1="960" y1="0" x2="960" y2="520"/>
+      <line x1="1080" y1="0" x2="1080" y2="520"/><line x1="1200" y1="0" x2="1200" y2="520"/>
+    </g>
+  </g>
+  <!-- pulse -->
+  <circle cx="980" cy="240" r="180" fill="url(#pulse)"/>
+  <circle cx="980" cy="240" r="120" fill="url(#pulse)"/>
+  <circle cx="980" cy="240" r="60" fill="url(#pulse)"/>
+  <!-- droplet (target) -->
+  <g transform="translate(950,180)">
+    <path d="M60 0 C80 40, 120 80, 120 120 A60 60 0 1 1 0 120 C0 80, 40 40, 60 0Z" fill="#e0f2fe" opacity="0.95"/>
+    <circle cx="60" cy="140" r="22" fill="#0ea5e9"/>
+  </g>
+  <!-- sensor bars -->
+  <g fill="rgba(255,255,255,0.3)">
+    <rect x="120" y="420" width="200" height="6"/><rect x="340" y="420" width="160" height="6"/>
+    <rect x="520" y="420" width="220" height="6"/><rect x="760" y="420" width="140" height="6"/>
+  </g>
+</svg>
